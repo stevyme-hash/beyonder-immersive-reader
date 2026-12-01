@@ -39,7 +39,6 @@ You do not need to install or run a local server to use the GitHub-connected dep
 - Searchable chapter library with volumes, navigation, bookmarks, and reading progress
 - Reader themes, typography controls, optional browser speech narration, and reduced-motion support
 - Illustration gallery and responsive, atmospheric layouts
-- Optional Buy Me a Coffee support link
 - Local journal, highlights, reading history, and milestones stored in browser `localStorage`
 - Optional ambience is off by default and starts only after the reader activates it
 
